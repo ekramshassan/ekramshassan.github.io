@@ -85,114 +85,58 @@
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://www.example.com/en/work/executive-strategy-presentation</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/executive-strategy-presentation" />
-<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/executive-strategy-presentation" />
+<loc>https://www.example.com/en/work/ugc-content-report</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/ugc-content-report" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/ugc-content-report" />
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://www.example.com/ar/work/executive-strategy-presentation</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/executive-strategy-presentation" />
-<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/executive-strategy-presentation" />
+<loc>https://www.example.com/ar/work/ugc-content-report</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/ugc-content-report" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/ugc-content-report" />
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://www.example.com/en/work/corporate-company-profile</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/corporate-company-profile" />
-<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/corporate-company-profile" />
+<loc>https://www.example.com/en/work/long-shadow-report</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/long-shadow-report" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/long-shadow-report" />
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://www.example.com/ar/work/corporate-company-profile</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/corporate-company-profile" />
-<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/corporate-company-profile" />
+<loc>https://www.example.com/ar/work/long-shadow-report</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/long-shadow-report" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/long-shadow-report" />
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://www.example.com/en/work/annual-impact-report</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/annual-impact-report" />
-<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/annual-impact-report" />
+<loc>https://www.example.com/en/work/first-million-report</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/first-million-report" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/first-million-report" />
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://www.example.com/ar/work/annual-impact-report</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/annual-impact-report" />
-<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/annual-impact-report" />
+<loc>https://www.example.com/ar/work/first-million-report</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/first-million-report" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/first-million-report" />
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://www.example.com/en/work/data-story-infographics</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/data-story-infographics" />
-<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/data-story-infographics" />
+<loc>https://www.example.com/en/work/social-carousel-covers</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/social-carousel-covers" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/social-carousel-covers" />
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
 <url>
-<loc>https://www.example.com/ar/work/data-story-infographics</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/data-story-infographics" />
-<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/data-story-infographics" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://www.example.com/en/work/visual-identity-system</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/visual-identity-system" />
-<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/visual-identity-system" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://www.example.com/ar/work/visual-identity-system</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/visual-identity-system" />
-<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/visual-identity-system" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://www.example.com/en/work/awareness-campaign</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/awareness-campaign" />
-<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/awareness-campaign" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://www.example.com/ar/work/awareness-campaign</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/awareness-campaign" />
-<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/awareness-campaign" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://www.example.com/en/work/event-print-collateral</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/event-print-collateral" />
-<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/event-print-collateral" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://www.example.com/ar/work/event-print-collateral</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/event-print-collateral" />
-<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/event-print-collateral" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://www.example.com/en/work/key-visual-art-direction</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/key-visual-art-direction" />
-<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/key-visual-art-direction" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://www.example.com/ar/work/key-visual-art-direction</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/key-visual-art-direction" />
-<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/key-visual-art-direction" />
+<loc>https://www.example.com/ar/work/social-carousel-covers</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/social-carousel-covers" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/social-carousel-covers" />
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
