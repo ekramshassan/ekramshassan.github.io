@@ -85,6 +85,20 @@
 <priority>0.8</priority>
 </url>
 <url>
+<loc>https://www.example.com/en/work/reports-collection</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/reports-collection" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/reports-collection" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.example.com/ar/work/reports-collection</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/reports-collection" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/reports-collection" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
 <loc>https://www.example.com/en/work/ugc-content-report</loc>
 <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/ugc-content-report" />
 <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/ugc-content-report" />
@@ -137,6 +151,90 @@
 <loc>https://www.example.com/ar/work/first-million-report</loc>
 <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/first-million-report" />
 <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/first-million-report" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/work/rawdah-visitor-guide</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/rawdah-visitor-guide" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/rawdah-visitor-guide" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.example.com/ar/work/rawdah-visitor-guide</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/rawdah-visitor-guide" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/rawdah-visitor-guide" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/work/media-assets-report</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/media-assets-report" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/media-assets-report" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.example.com/ar/work/media-assets-report</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/media-assets-report" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/media-assets-report" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/work/community-initiative-report</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/community-initiative-report" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/community-initiative-report" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.example.com/ar/work/community-initiative-report</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/community-initiative-report" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/community-initiative-report" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/work/culture-in-numbers</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/culture-in-numbers" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/culture-in-numbers" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.example.com/ar/work/culture-in-numbers</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/culture-in-numbers" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/culture-in-numbers" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/work/saudi-wildlife</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/saudi-wildlife" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/saudi-wildlife" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.example.com/ar/work/saudi-wildlife</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/saudi-wildlife" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/saudi-wildlife" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.example.com/en/work/heritage-stories</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/heritage-stories" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/heritage-stories" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.example.com/ar/work/heritage-stories</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/heritage-stories" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/heritage-stories" />
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
