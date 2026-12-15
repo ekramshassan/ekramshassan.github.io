@@ -113,6 +113,20 @@
 <priority>0.6</priority>
 </url>
 <url>
+<loc>https://www.example.com/en/work/building-bridges-report</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/building-bridges-report" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/building-bridges-report" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://www.example.com/ar/work/building-bridges-report</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/building-bridges-report" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/building-bridges-report" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
 <loc>https://www.example.com/en/work/first-million-report</loc>
 <xhtml:link rel="alternate" hreflang="en" href="https://www.example.com/en/work/first-million-report" />
 <xhtml:link rel="alternate" hreflang="ar" href="https://www.example.com/ar/work/first-million-report" />
