@@ -11,7 +11,7 @@
 :HL["/_next/static/media/d902bc2bfdd0a4cb-s.p.1g73gv09-xcb6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/e63b65bb308a9351-s.p.3j3877k49yy0l.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 4:[["children",{"s":"__PAGE__","h":160}]]
-3:[["children",{"s":{"n":"slug","t":"d","k":"expo-2030-ideas-deck","s":[]},"h":131168,"c":"$Q4"}]]
+3:[["children",{"s":{"n":"slug","t":"d","k":"makkah-voice-launch-strategy","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":"work","h":262208,"c":"$Q3"}]]
-1:[["children",{"s":{"n":"locale","t":"d","k":"ar","s":[]},"h":393264,"c":"$Q2"}]]
-0:{"b":"jb_lgZHYJn3iB4Dyi4o0_","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+1:[["children",{"s":{"n":"locale","t":"d","k":"en","s":[]},"h":393264,"c":"$Q2"}]]
+0:{"b":"RGz0iPZNErLrxqB9Ar5a8","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
