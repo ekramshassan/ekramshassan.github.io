@@ -97,6 +97,22 @@
 <priority>0.8</priority>
 </url>
 <url>
+<loc>https://ekramshassan.github.io/en/work/real-estate-awareness-deck/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://ekramshassan.github.io/en/work/real-estate-awareness-deck/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://ekramshassan.github.io/ar/work/real-estate-awareness-deck/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://ekramshassan.github.io/en/work/real-estate-awareness-deck/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://ekramshassan.github.io/ar/work/real-estate-awareness-deck/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://ekramshassan.github.io/en/work/real-estate-awareness-deck/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://ekramshassan.github.io/ar/work/real-estate-awareness-deck/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://ekramshassan.github.io/en/work/real-estate-awareness-deck/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
 <loc>https://ekramshassan.github.io/en/work/reports-collection/</loc>
 <xhtml:link rel="alternate" hreflang="en" href="https://ekramshassan.github.io/en/work/reports-collection/" />
 <xhtml:link rel="alternate" hreflang="ar" href="https://ekramshassan.github.io/ar/work/reports-collection/" />
@@ -177,6 +193,22 @@
 <priority>0.6</priority>
 </url>
 <url>
+<loc>https://ekramshassan.github.io/en/work/society-science-tech/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://ekramshassan.github.io/en/work/society-science-tech/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://ekramshassan.github.io/ar/work/society-science-tech/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://ekramshassan.github.io/en/work/society-science-tech/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://ekramshassan.github.io/ar/work/society-science-tech/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://ekramshassan.github.io/en/work/society-science-tech/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://ekramshassan.github.io/ar/work/society-science-tech/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://ekramshassan.github.io/en/work/society-science-tech/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
 <loc>https://ekramshassan.github.io/en/work/economy-in-numbers/</loc>
 <xhtml:link rel="alternate" hreflang="en" href="https://ekramshassan.github.io/en/work/economy-in-numbers/" />
 <xhtml:link rel="alternate" hreflang="ar" href="https://ekramshassan.github.io/ar/work/economy-in-numbers/" />
@@ -221,22 +253,6 @@
 <xhtml:link rel="alternate" hreflang="en" href="https://ekramshassan.github.io/en/work/culture-and-occasions/" />
 <xhtml:link rel="alternate" hreflang="ar" href="https://ekramshassan.github.io/ar/work/culture-and-occasions/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://ekramshassan.github.io/en/work/culture-and-occasions/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://ekramshassan.github.io/en/work/society-science-tech/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://ekramshassan.github.io/en/work/society-science-tech/" />
-<xhtml:link rel="alternate" hreflang="ar" href="https://ekramshassan.github.io/ar/work/society-science-tech/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://ekramshassan.github.io/en/work/society-science-tech/" />
-<changefreq>monthly</changefreq>
-<priority>0.6</priority>
-</url>
-<url>
-<loc>https://ekramshassan.github.io/ar/work/society-science-tech/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://ekramshassan.github.io/en/work/society-science-tech/" />
-<xhtml:link rel="alternate" hreflang="ar" href="https://ekramshassan.github.io/ar/work/society-science-tech/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://ekramshassan.github.io/en/work/society-science-tech/" />
 <changefreq>monthly</changefreq>
 <priority>0.6</priority>
 </url>
