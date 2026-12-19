@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/0wy8u9q-xfwwl.css","style"]
+:HL["/_next/static/chunks/30ejj594co1p4.css","style"]
 :HL["/_next/static/media/420d6ef977b34540-s.p.0-uv4l43gdmt7.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/4b17ec34145b5025-s.p.1cdo_ayqo8nkw.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/78eb2d37ccba2007-s.p.2csanl8cs02r-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -14,4 +14,4 @@
 3:[["children",{"s":{"n":"slug","t":"d","k":"heritage-stories","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":"work","h":262208,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"en","s":[]},"h":393264,"c":"$Q2"}]]
-0:{"b":"cUG4Q7CK3VAoL4GUnjZTg","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"8MCO_5tc85QXQ9ZXC-J2q","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
