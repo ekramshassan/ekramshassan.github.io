@@ -417,6 +417,38 @@
 <priority>0.6</priority>
 </url>
 <url>
+<loc>https://ekramshassan.github.io/en/work/monthly-financial-newsletter/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://ekramshassan.github.io/en/work/monthly-financial-newsletter/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://ekramshassan.github.io/ar/work/monthly-financial-newsletter/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://ekramshassan.github.io/en/work/monthly-financial-newsletter/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://ekramshassan.github.io/ar/work/monthly-financial-newsletter/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://ekramshassan.github.io/en/work/monthly-financial-newsletter/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://ekramshassan.github.io/ar/work/monthly-financial-newsletter/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://ekramshassan.github.io/en/work/monthly-financial-newsletter/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://ekramshassan.github.io/en/work/report-launch-emails/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://ekramshassan.github.io/en/work/report-launch-emails/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://ekramshassan.github.io/ar/work/report-launch-emails/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://ekramshassan.github.io/en/work/report-launch-emails/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://ekramshassan.github.io/ar/work/report-launch-emails/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://ekramshassan.github.io/en/work/report-launch-emails/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://ekramshassan.github.io/ar/work/report-launch-emails/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://ekramshassan.github.io/en/work/report-launch-emails/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
 <loc>https://ekramshassan.github.io/en/work/heritage-stories/</loc>
 <xhtml:link rel="alternate" hreflang="en" href="https://ekramshassan.github.io/en/work/heritage-stories/" />
 <xhtml:link rel="alternate" hreflang="ar" href="https://ekramshassan.github.io/ar/work/heritage-stories/" />
