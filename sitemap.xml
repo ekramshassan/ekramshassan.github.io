@@ -465,6 +465,22 @@
 <priority>0.6</priority>
 </url>
 <url>
+<loc>https://ekramshassan.github.io/en/work/celebrity-media-report/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://ekramshassan.github.io/en/work/celebrity-media-report/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://ekramshassan.github.io/ar/work/celebrity-media-report/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://ekramshassan.github.io/en/work/celebrity-media-report/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://ekramshassan.github.io/ar/work/celebrity-media-report/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://ekramshassan.github.io/en/work/celebrity-media-report/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://ekramshassan.github.io/ar/work/celebrity-media-report/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://ekramshassan.github.io/en/work/celebrity-media-report/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
 <loc>https://ekramshassan.github.io/en/work/monthly-financial-newsletter/</loc>
 <xhtml:link rel="alternate" hreflang="en" href="https://ekramshassan.github.io/en/work/monthly-financial-newsletter/" />
 <xhtml:link rel="alternate" hreflang="ar" href="https://ekramshassan.github.io/ar/work/monthly-financial-newsletter/" />
