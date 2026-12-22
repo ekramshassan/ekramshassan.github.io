@@ -241,6 +241,22 @@
 <priority>0.6</priority>
 </url>
 <url>
+<loc>https://ekramshassan.github.io/en/work/podcast-market-report/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://ekramshassan.github.io/en/work/podcast-market-report/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://ekramshassan.github.io/ar/work/podcast-market-report/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://ekramshassan.github.io/en/work/podcast-market-report/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://ekramshassan.github.io/ar/work/podcast-market-report/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://ekramshassan.github.io/en/work/podcast-market-report/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://ekramshassan.github.io/ar/work/podcast-market-report/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://ekramshassan.github.io/en/work/podcast-market-report/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
 <loc>https://ekramshassan.github.io/en/work/ugc-content-report/</loc>
 <xhtml:link rel="alternate" hreflang="en" href="https://ekramshassan.github.io/en/work/ugc-content-report/" />
 <xhtml:link rel="alternate" hreflang="ar" href="https://ekramshassan.github.io/ar/work/ugc-content-report/" />
