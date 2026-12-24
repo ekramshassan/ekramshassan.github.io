@@ -337,6 +337,22 @@
 <priority>0.6</priority>
 </url>
 <url>
+<loc>https://ekramshassan.github.io/en/work/social-investment/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://ekramshassan.github.io/en/work/social-investment/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://ekramshassan.github.io/ar/work/social-investment/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://ekramshassan.github.io/en/work/social-investment/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://ekramshassan.github.io/ar/work/social-investment/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://ekramshassan.github.io/en/work/social-investment/" />
+<xhtml:link rel="alternate" hreflang="ar" href="https://ekramshassan.github.io/ar/work/social-investment/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://ekramshassan.github.io/en/work/social-investment/" />
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
 <loc>https://ekramshassan.github.io/en/work/news-infographics/</loc>
 <xhtml:link rel="alternate" hreflang="en" href="https://ekramshassan.github.io/en/work/news-infographics/" />
 <xhtml:link rel="alternate" hreflang="ar" href="https://ekramshassan.github.io/ar/work/news-infographics/" />
