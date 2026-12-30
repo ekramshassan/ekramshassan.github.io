@@ -1,7 +1,7 @@
-:HL["/_next/static/chunks/3wmuk3y7r8z8n.css","style"]
+:HL["/_next/static/chunks/40ivgb38feph4.css","style"]
 :HC["/",""]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"saudi-motion-frames","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":"work","h":262208,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"ar","s":[]},"h":393264,"c":"$Q2"}]]
-0:{"b":"2XhdU-EBwk5DebprA2Ujo","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"grPL2No9Oehqq-drVMIow","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
