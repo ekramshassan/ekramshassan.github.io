@@ -1,7 +1,7 @@
-:HL["/_next/static/chunks/40ivgb38feph4.css","style"]
+:HL["/_next/static/chunks/09mjmuuck6byy.css","style"]
 :HC["/",""]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"article-plastic-recycling","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":"work","h":262208,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"en","s":[]},"h":393264,"c":"$Q2"}]]
-0:{"b":"nIoQm5tpbM6xiL7GuAHgQ","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"QQyuj1nLqHvZ70GkZ7g-K","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
