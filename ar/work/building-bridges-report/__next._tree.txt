@@ -1,7 +1,7 @@
-:HL["/_next/static/chunks/0tq6_lkf7_jrp.css","style"]
+:HL["/_next/static/chunks/1_jqucvgfphzw.css","style"]
 :HC["/",""]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"building-bridges-report","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":"work","h":262208,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"ar","s":[]},"h":393264,"c":"$Q2"}]]
-0:{"b":"L2zu0JMS6Fi3eJGdOBKlB","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"BWu_3iV3QJc3yIFG3OcUc","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
