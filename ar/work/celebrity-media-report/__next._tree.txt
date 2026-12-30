@@ -1,7 +1,7 @@
-:HL["/_next/static/chunks/1xlce4rx3nv8m.css","style"]
+:HL["/_next/static/chunks/1dma_d33sbqx4.css","style"]
 :HC["/",""]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"celebrity-media-report","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":"work","h":262208,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"ar","s":[]},"h":393264,"c":"$Q2"}]]
-0:{"b":"i2QvzdtIqVonXXCOJ-OE4","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"5dtvDUEqDeb2X2GU5dOoI","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
